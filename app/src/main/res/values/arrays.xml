@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LSPosed 推荐作用域：国产应用包名清单 -->
+    <string-array name="xposed_scope">
+        <!-- 社交通讯 -->
+        <item>com.tencent.mm</item>
+        <item>com.tencent.mobileqq</item>
+        <item>com.tencent.tim</item>
+        <item>com.tencent.wework</item>
+        <item>com.tencent.androidqqmail</item>
+        <item>com.ss.android.lark</item>
+        <item>com.alibaba.android.rimet</item>
+        <item>com.sina.weibo</item>
+        <item>com.sina.weibo.international</item>
+        <item>com.xingin.xhs</item>
+        <item>com.zhihu.android</item>
+        <item>com.douban.frodo</item>
+        <item>com.immomo.momo</item>
+        <item>com.p1.mobile.putong</item>
+        <item>com.soulapp.android</item>
+
+        <!-- 电商 / 生活 -->
+        <item>com.taobao.taobao</item>
+        <item>com.tmall.wireless</item>
+        <item>com.taobao.litetao</item>
+        <item>com.taobao.idlefish</item>
+        <item>com.taobao.trip</item>
+        <item>com.jingdong.app.mall</item>
+        <item>com.jingdong.jdjr</item>
+        <item>com.xunmeng.pinduoduo</item>
+        <item>com.achievo.vipshop</item>
+        <item>com.shizhuang.duapp</item>
+        <item>com.smzdm.client.android</item>
+        <item>com.suning.mobile.ebuy</item>
+        <item>com.sankuai.meituan</item>
+        <item>com.sankuai.meituan.takeoutnew</item>
+        <item>com.dianping.v1</item>
+        <item>me.ele</item>
+        <item>com.cainiao.wireless</item>
+        <item>com.eg.android.AlipayGphone</item>
+        <item>com.unionpay</item>
+        <item>com.icbc</item>
+        <item>com.chinamworld.main</item>
+        <item>com.chinamworld.bocmbci</item>
+        <item>com.cmbchina.ccd.pluto.cmbActivity</item>
+        <item>com.android.bankabc</item>
+        <item>com.hexin.plat.android</item>
+
+        <!-- 出行 / 地图 -->
+        <item>com.sdu.didi.psnger</item>
+        <item>com.jingyao.easybike</item>
+        <item>com.autonavi.minimap</item>
+        <item>com.baidu.BaiduMap</item>
+        <item>com.tencent.map</item>
+        <item>com.MobileTicket</item>
+        <item>com.Qunar</item>
+        <item>ctrip.android.view</item>
+        <item>com.umetrip.android.msky.app</item>
+        <item>com.tmri.app.main</item>
+        <item>com.sdjictec.qdmetro</item>
+
+        <!-- 内容 / 娱乐 -->
+        <item>com.ss.android.ugc.aweme</item>
+        <item>com.ss.android.ugc.aweme.lite</item>
+        <item>com.ss.android.ugc.live</item>
+        <item>com.smile.gifmaker</item>
+        <item>com.kuaishou.nebula</item>
+        <item>com.ss.android.article.news</item>
+        <item>com.ss.android.article.video</item>
+        <item>com.baidu.haokan</item>
+        <item>tv.danmaku.bili</item>
+        <item>com.tencent.qqlive</item>
+        <item>com.qiyi.video</item>
+        <item>com.youku.phone</item>
+        <item>com.hunantv.imgo.activity</item>
+        <item>com.sohu.sohuvideo</item>
+        <item>com.netease.cloudmusic</item>
+        <item>com.tencent.qqmusic</item>
+        <item>com.kugou.android</item>
+        <item>com.kuwo.player</item>
+        <item>cn.kuwo.kwmusiccar</item>
+        <item>com.ximalaya.ting.android</item>
+        <item>com.luna.music</item>
+        <item>com.tencent.karaoke</item>
+        <item>com.duowan.kiwi</item>
+        <item>com.douyu.xl.douyutv</item>
+        <item>com.qq.reader</item>
+        <item>com.tencent.weiyun</item>
+
+        <!-- 系统工具 / 应用商店 -->
+        <item>com.baidu.searchbox</item>
+        <item>com.baidu.netdisk</item>
+        <item>com.tencent.mtt</item>
+        <item>com.UCMobile</item>
+        <item>com.quark.browser</item>
+        <item>com.wps.office</item>
+        <item>cn.wps.moffice_eng</item>
+        <item>com.youdao.dict</item>
+        <item>com.eusoft.eudic</item>
+        <item>com.xunlei.downloadprovider</item>
+        <item>com.tencent.android.qqdownloader</item>
+        <item>com.xiaomi.market</item>
+        <item>com.xiaomi.mipicks</item>
+        <item>com.huawei.appmarket</item>
+        <item>com.oppo.market</item>
+        <item>com.heytap.market</item>
+        <item>com.bbk.appstore</item>
+        <item>com.coolapk.market</item>
+        <item>com.wandoujia.phoenix2</item>
+
+        <!-- 输入法 -->
+        <item>com.sohu.inputmethod.sogou</item>
+        <item>com.iflytek.inputmethod</item>
+        <item>com.baidu.input</item>
+        <item>com.tencent.qqpinyin</item>
+        <item>com.baidu.input_huawei</item>
+        <item>com.sohu.inputmethod.sogou.xiaomi</item>
+
+        <!-- 厂商服务 -->
+        <item>com.miui.securitycenter</item>
+        <item>com.miui.home</item>
+        <item>com.xiaomi.account</item>
+        <item>com.miui.gallery</item>
+        <item>com.huawei.hwid</item>
+        <item>com.huawei.android.launcher</item>
+        <item>com.huawei.systemmanager</item>
+        <item>com.coloros.safecenter</item>
+        <item>com.oppo.safe</item>
+        <item>com.bbk.launcher2</item>
+
+        <!-- AI / 其他 -->
+        <item>com.deepseek.chat</item>
+        <item>com.moonshot.kimichat</item>
+        <item>com.bytedance.trae.cn</item>
+        <item>com.tencent.hunyuan.app.chat</item>
+        <item>com.alibaba.tongyi</item>
+        <item>com.baidu.newapp</item>
+        <item>com.chaoxing.mobile</item>
+        <item>com.xuetangx.ykt</item>
+        <item>com.able.wisdomtree</item>
+        <item>com.gotokeep.keep</item>
+        <item>com.sinovatech.unicom.ui</item>
+        <item>com.hanweb.android.sdzwfw.activity</item>
+    </string-array>
+</resources>

@@ -1,0 +1,28 @@
+{
+  "app_name": "ClipGuard",
+  "package_name": "com.example.clipguard",
+  "project_dir": "/sdcard/Download/Operit/android_projects/ClipGuard",
+  "requirement": "LSPosed 模块：拦截任意应用读取剪贴板，getPrimaryClip 返回伪造 ClipData（空串或5位随机数字），hasPrimaryClip 返回 true，getPrimaryClipDescription 返回伪造描述。",
+  "created_at": "2026-12-26T13:05:00.000Z",
+  "architecture": "Xposed Module",
+  "min_sdk": 23,
+  "target_sdk": 34,
+  "language": "Java",
+  "build_system": "Gradle",
+  "template": "internal",
+  "ui_framework": "none",
+  "dependencies": [
+    "de.robv.android.xposed:api:82"
+  ],
+  "ui_layout": {},
+  "file_plan": [
+    "settings.gradle",
+    "build.gradle",
+    "gradle.properties",
+    "app/build.gradle",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/assets/xposed_init",
+    "app/src/main/java/com/example/clipguard/ClipGuardHook.java"
+  ],
+  "status": "planned"
+}
